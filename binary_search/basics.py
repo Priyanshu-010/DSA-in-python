@@ -1,5 +1,5 @@
-nums = [-1,0,3,5,9,12]
-target = 0
+nums = [-1,1,3,5,9,12]
+target = 10
 n =len(nums)
 low = 0
 high= n-1
@@ -44,6 +44,22 @@ high= n-1
 
 # Lower Bound
 
+# my code *************************
+
+# ans = n
+
+# while low <= high:
+#   mid = (low + high) //2
+
+#   if nums[mid] >= target:
+#     ans = mid
+#     high = mid -1
+#   else:
+#     low = mid+1
+# print(ans)
+
+# real code (same as above) ********************
+
 # lb = n
 
 # while low <= high:
@@ -56,19 +72,21 @@ high= n-1
 
 # print(lb)
 
+# ===========================================================
+
 # Upper Bound
 
-ub = n
+# ub = n
 
-while low <= high:
-  mid = (low+high)//2
-  if nums[mid] > target:
-    ub = mid
-    high = mid-1
-  else:
-    low = mid+1
+# while low <= high:
+#   mid = (low+high)//2
+#   if nums[mid] > target:
+#     ub = mid
+#     high = mid-1
+#   else:
+#     low = mid+1
 
-print(ub)
+# print(ub)
 
 # Time Complexity: O(log n), Space complexity: O(1)
 
